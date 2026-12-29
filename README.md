@@ -1,99 +1,31 @@
-# Hi 👋, I'm Mahmoud Mohamed Abdelaziz
-### 📊 Passionate Data Analyst & Business Intelligence Enthusiast
+# Hi, I'm Mahmoud Elmahdy
 
-<p align="left">
-<a href="https://github.com/MahmoudElMahdi">
-  <img src="https://komarev.com/ghpvc/?username=MahmoudElMahdi&label=Profile%20views&color=0e75b6&style=flat" alt="MahmoudElMahdi" />
-</a>
-</p>
+### Data Analyst & Business Intelligence Developer (Power BI · SQL · Python · Excel/VBA)
 
----
+Delivering end-to-end BI solutions, Star Schema data models, and reporting automation for **DACH & GCC** teams (open to relocation and remote roles).  
+4+ years of experience · 150+ analytics projects · 70+ Power BI & Excel dashboards · 27 verified five-star reviews.
 
-### 💫 About Me
-- 🔭 **Current Focus:** Developing advanced data analysis solutions using SQL and Python.
-- 🌱 **Learning:** Mastering Advanced Power BI, DAX, and Statistical Mathematics for Data Science.
-- 👯 **Collaboration:** Open to contributing to open-source data projects and collaborative research.
-- 💬 **Ask me about:** Excel (VBA/Power Query), SQL, Python, Power BI, and Data Storytelling.
-- 📫 **Reach me:** [mahmoud.ilmahdy1@gmail.com](mailto:mahmoud.ilmahdy1@gmail.com)
+🌐 **Portfolio:** [English](https://mahmoud-elmahdy.vercel.app/) · [Deutsch](https://mahmoud-elmahdy.vercel.app/de/) &nbsp;|&nbsp; 💼 **LinkedIn:** [linkedin.com/in/mahmoud-il-mahdy](https://www.linkedin.com/in/mahmoud-il-mahdy/) &nbsp;|&nbsp; ✉️ **Email:** [mahmoud.ilmahdy1@gmail.com](mailto:mahmoud.ilmahdy1@gmail.com)
+
+**Languages:** Arabic (Native) | English (Fluent) | German (B2 — Professional working experience)
 
 ---
 
-### 💼 Experience & Featured Projects
-* **Freelance Data Analyst (3+ Years):** Delivering customized data analysis, ETL pipelines, and interactive dashboard services to clients via platforms like Khamsat and Mostaql.
+## Featured Flagship Projects
 
-### 🏆 Education 
-* **B.Sc. in Management Information Systems (MIS)** — *Alexandria University (Grade: Very Good, Graduated 2022)*
-
----
-
-### 🛠️ Languages and Tools
-
-**Data Analysis & Visualization**
-<p align="left">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=microsoftpowerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" alt="Scikit Learn" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=flat&logo=matplotlib&logoColor=black" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-4479A1?style=flat&logo=python&logoColor=white" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/German_B2-orange?style=flat&logo=google-translate&logoColor=white" alt="German B2" />
-</p>
-
-**Databases & Cloud**
-<p align="left">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white" alt="AWS" />
-</p>
-
-**Development & Machine Learning**
-<p align="left">
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" alt="Scikit Learn" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-</p>
-
-**🧠 Soft Skills**
-<p align="left">
-  <img src="https://img.shields.io/badge/Problem_Solving-8E44AD?style=flat&logo=kaggle&logoColor=white" alt="Problem Solving" />
-  <img src="https://img.shields.io/badge/Communication-2980B9?style=flat&logo=googlemessages&logoColor=white" alt="Communication" />
-  <img src="https://img.shields.io/badge/Teamwork-27AE60?style=flat&logo=microsoftteams&logoColor=white" alt="Teamwork" />
-  <img src="https://img.shields.io/badge/Analytical_Thinking-E67E22?style=flat&logo=googleanalytics&logoColor=white" alt="Analytical Thinking" />
-  <img src="https://img.shields.io/badge/Time_Management-C0392B?style=flat&logo=googlecalendar&logoColor=white" alt="Time Management" />
-</p>
+| Project | Stack | Verified Impact & Highlights | Live / Repo |
+| :--- | :--- | :--- | :--- |
+| **[Global Sales Analysis](https://github.com/MahmoudElMahdi/global-sales-analysis)** | Power BI (PBIP/TMDL), DAX, M, RLS | **€25.41M** EUR-normalized revenue (**41.19%** gross margin, **60,339** units across 6 markets), dynamic ECB FX, Calculation Groups & 6-market RLS | [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNTY4YmZmYTEtYjFjOS00YTYwLTkxZWMtMmE2MTMzZmM5Nzc4IiwidCI6IjFjMDczMzM0LWM0M2QtNGY2NC1hZjY1LWI3MmM2Y2UwMGI0MCJ9) · [Repo](https://github.com/MahmoudElMahdi/global-sales-analysis) |
+| **[Apex Commerce — SaaS Revenue Analytics](https://github.com/MahmoudElMahdi/saas-revenue-analytics)** | Power BI (PBIP), Python ETL, DAX, Star Schema | **€19.60M** ARR, **98.7%** NRR/GRR, cohort churn & **€73.90M** services realization with **0.00%** reconciliation variance across 9,985 snapshots | [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNTBiNWVkM2QtMTUwZi00ZjlhLTg0NzgtMTNiOWFlNTUzMWI1IiwidCI6IjFjMDczMzM0LWM0M2QtNGY2NC1hZjY1LWI3MmM2Y2UwMGI0MCJ9) · [Repo](https://github.com/MahmoudElMahdi/saas-revenue-analytics) |
+| **[BigMart Retail Sales Analysis](https://github.com/MahmoudElMahdi/bigmart-sales-analysis)** | Power BI (PBIP/TMDL), DAX, Power Query | **$18.59M** across 10 outlets & 1,559 SKUs; identified `OUT027` (**$3,694** avg velocity) & `Item_MRP` (`r = +0.57`) + audited 3-page Executive PDF | [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTAzOTA1ZmItYjA4NC00N2JlLWE2ODYtOWNmNzk3Yjc4ZjM5IiwidCI6IjFjMDczMzM0LWM0M2QtNGY2NC1hZjY1LWI3MmM2Y2UwMGI0MCJ9) · [Repo](https://github.com/MahmoudElMahdi/bigmart-sales-analysis) |
+| **[Enterprise SQL Data Warehouse](https://github.com/MahmoudElMahdi/enterprise-data-warehouse-sql)** | SQL Server (T-SQL), ETL, Star Schema | Medallion Architecture (**Bronze / Silver / Gold**) unifying CRM & ERP sources with batch ETL and analytical Star Schema views | [Repo](https://github.com/MahmoudElMahdi/enterprise-data-warehouse-sql) |
+| **[Aviation Ground Operations Analytics](https://github.com/MahmoudElMahdi/aviation-ops-analytics)** | Excel/VBA, Power Query, Statistical Modeling | Cut executive reporting from **10 days → 1 day** and reduced shift flight-delay costs by **>20%** without new hires *(NDA-compliant synthetic showcase)* | [Repo](https://github.com/MahmoudElMahdi/aviation-ops-analytics) |
+| **[Rail Engineering (ECR) Automation Suite](https://github.com/MahmoudElMahdi/rail-ops-automation)** | Excel/VBA, OLAP Pivots, 52-Week Gantt | 4-system VBA suite (16 sheets, 72 pivots, 6-gate compliance) saving **3+ hours/day** across 4 engineering teams *(NDA-compliant synthetic showcase)* | [Repo](https://github.com/MahmoudElMahdi/rail-ops-automation) |
 
 ---
 
-### 🔗 Connect with me
-<p align="left">
-<a href="https://www.linkedin.com/in/mahmoud-il-mahdy/" target="blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://medium.com/@mahmoud.ilmahdy1" target="blank">
-  <img src="https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white" alt="Medium" />
-</a>
-<a href="https://mahmoud-elmahdy.vercel.app/" target="blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-</p>
+## Core Technical Stack
 
----
-
-### 📈 GitHub Stats
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=MahmoudElMahdi&show_icons=true&locale=en&layout=compact" alt="MahmoudElMahdi" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=MahmoudElMahdi&show_icons=true&locale=en" alt="MahmoudElMahdi" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=MahmoudElMahdi&" alt="MahmoudElMahdi" /></p>
-
----
-
-### 📄 Professional Links
-* 🌐 **Portfolio:** [Visit My Website](https://mahmoud-elmahdy.vercel.app/)
-* ✍️ **Articles:** [Read on LinkedIn](https://www.linkedin.com/in/mahmoud-il-mahdy/)
-* 💼 **Resume:** [View Full Experiences](https://mahmoud-elmahdy.vercel.app/resume/)
+- **BI & Visualization:** ![Power BI](https://img.shields.io/badge/Power_BI-PBIP_%2F_DAX_%2F_Power_Query_%2F_RLS-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-VBA_%2F_Power_Query_%2F_OLAP-217346?style=flat-square)
+- **Databases & Warehousing:** ![SQL Server](https://img.shields.io/badge/SQL_Server-T--SQL_%2F_Star_Schema-CC2927?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+- **Analytics & Data Workflows:** ![Python](https://img.shields.io/badge/Python-Pandas_%2F_NumPy_%2F_Scikit--learn-3776AB?style=flat-square&logo=python&logoColor=white) ![Alteryx](https://img.shields.io/badge/Alteryx-ETL_Workflows-0078C0?style=flat-square)
